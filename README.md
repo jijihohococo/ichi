@@ -20,6 +20,7 @@ This framework is open source under the [MIT license](LICENSE.md).
 		- [Controller](#controller)
 		- [View](#view)
 		- [Validation](#validation)
+	- [Supported PHP Versions](#supported-php-versions)
 
 ## Installation
 
@@ -218,3 +219,7 @@ You can display validation error messages in your view PHP file:
 ```
 
 For more details, use <a href="https://github.com/jijihohococo/ichi-validation/blob/master/README.md">this documentation</a>.
+
+## Supported PHP Versions
+
+7.3, 7.4, 8.0, 8.1, 8.2, 8.3, 8.4, 8.5, 8.6
