@@ -1,4 +1,5 @@
 {
+	"$schema": "https://getcomposer.org/schema.json",
 	"name": "jijihohococo/ichi",
 	"type": "project",
 	"description": "Ichi PHP MVC Framework",
