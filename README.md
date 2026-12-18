@@ -30,9 +30,9 @@ composer create-project jijihohococo/ichi your_project
 
 ## Setup
 
-First, you must create a `.env` file in your project folder. Then declare your actual database name, database username, and password in that file.
+First, create a `.env` file in your project folder. Then configure your database credentials and session name in that file.
 
-<b>You can see the required format in `.env.example` under your project folder.</b>
+<b>You can find the required configuration format in .env.example under your project folder.</b>
 
 <i>In your `.env` file</i>
 
@@ -43,7 +43,11 @@ DB_PORT=3306
 DB_DATABASE=your_database_name
 DB_USERNAME=your_database_user_name
 DB_PASSWORD=your_database_password
+
+SESSION_NAME=YOUR_APPLICATION_SESSION
 ```
+
+**Note:** Use a unique `SESSION_NAME` for each PHP application running on the same hostname to prevent session cookie conflicts.
 
 You can run the app from the public path:
 
